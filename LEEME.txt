@@ -1,0 +1,31 @@
+EASY WEBSITE — ESTUDIO DIGITAL
+
+ESTRUCTURA:
+- index.html: contenido y estructura de la página.
+- styles.css: diseño visual, paleta de colores y adaptación a celulares.
+- script.js: menú de navegación, formulario de contacto y enlaces directos a WhatsApp.
+- assets/: carpeta con las imágenes del sitio:
+  * easy_website_logo.png (logotipo oficial con fondo transparente).
+  * WhatsApp Image 2026-11-05 at 11.51.20 PM.jpeg (imagen promocional principal).
+
+CONFIGURAR WHATSAPP:
+1. Abre script.js.
+2. Busca: const WHATSAPP_NUMBER = "52XXXXXXXXXX";
+3. Reemplaza el texto por el número real de Easy Website con código de país,
+   sin signo +, espacios ni guiones.
+
+PLANES MOSTRADOS:
+- Básico: One Page, $2,000 MXN. Pagos: $1,200 anticipo, $400 al presentar
+  el diseño y $400 al entregar.
+- Intermedio: página web más completa, $1,200 MXN de anticipo + $499 MXN
+  mensuales, contratación mínima de 12 meses. Incluye monitoreo y actualizaciones
+  conforme al alcance acordado.
+
+PARA ABRIR:
+Mantén los archivos juntos y abre index.html en Chrome o usa Live Server en VS Code.
+La tipografía se carga desde Google Fonts o fuentes del sistema; si no hay internet,
+se usarán fuentes alternativas instaladas en el dispositivo.
+
+ANTES DE PUBLICAR:
+Confirma el alcance del plan Intermedio, cantidad de páginas internas, dominio,
+hosting, frecuencia de monitoreo y actualizaciones.
